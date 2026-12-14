@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict');const {withinHours,minuteOfDay}=require(process.argv[2]);
+const d=s=>new Date('2026-12-'+s+'+07:00');
+assert(withinHours(d('14T10:00:00'),d('14T12:00:00'),600,720));
+assert(!withinHours(d('14T09:59:00'),d('14T12:00:00'),600,720));
+assert(!withinHours(d('14T10:00:00'),d('14T12:01:00'),600,720));
+assert(withinHours(d('14T23:00:00'),d('15T02:00:00'),1080,120));
+assert(withinHours(d('15T01:00:00'),d('15T02:00:00'),1080,120));
+assert(!withinHours(d('15T01:00:00'),d('15T03:00:00'),1080,120));
+assert(withinHours(d('14T23:00:00'),d('15T12:00:00'),0,0));
+assert(!withinHours(d('14T23:00:00'),d('14T22:00:00'),0,0));
+assert.equal(minuteOfDay('23:59'),1439);assert.throws(()=>minuteOfDay('24:00'));console.log('10 assertions passed');

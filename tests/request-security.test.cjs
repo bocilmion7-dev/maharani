@@ -1,0 +1,16 @@
+const assert=require('node:assert/strict');
+const {sameOrigin}=require(process.argv[2]);
+const req=(origin,site)=>new Request('https://karaoke.example/api/admin',{headers:{...(origin?{origin}:{}),...(site?{'sec-fetch-site':site}:{})}});
+assert.equal(sameOrigin(req('https://karaoke.example','same-origin')),true);
+assert.equal(sameOrigin(req('https://evil.example')),false);
+assert.equal(sameOrigin(req('https://sub.karaoke.example','same-site')),false);
+assert.equal(sameOrigin(req()),false);
+assert.equal(sameOrigin(req('null')),false);
+assert.equal(sameOrigin(req('https://karaoke.example','cross-site')),false);
+assert.equal(sameOrigin(req('https://public.example'),'https://public.example'),true);
+assert.equal(sameOrigin(req('http://karaoke.example')),false);
+assert.equal(sameOrigin(req('https://karaoke.example/path')),false);
+assert.equal(sameOrigin(req('https://user@karaoke.example')),false);
+assert.equal(sameOrigin(req('https://karaoke.example?x=1')),false);
+assert.equal(sameOrigin(req('https://karaoke.example#x')),false);
+console.log('12 request security assertions passed');

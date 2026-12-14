@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict');const {roomPrice}=require(process.argv[2]);
+const p=(s,m,w=60000,e=120000)=>roomPrice(new Date(s),m,w,e);
+assert.equal(p('2026-12-11T23:30:00+07:00',60),90000);
+assert.equal(p('2026-12-13T23:30:00+07:00',60),90000);
+assert.equal(p('2026-12-12T10:00:00+07:00',90),180000);
+assert.equal(p('2026-12-14T10:00:00+07:00',90),90000);
+assert.equal(p('2026-12-12T10:00:00+07:00',60,60000,null),60000);
+assert.equal(p('2026-12-14T10:00:00+07:00',30,60001),30001);
+assert.throws(()=>p('invalid',60));assert.throws(()=>p('2026-12-14T10:00:00+07:00',0));
+console.log('8 pricing assertions passed');
