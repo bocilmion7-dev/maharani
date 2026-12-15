@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Suasana malam Maharani">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#14101c"/>
+      <stop offset="1" stop-color="#0b0a10"/>
+    </linearGradient>
+    <radialGradient id="moon" cx="0.75" cy="0.25" r="0.4">
+      <stop offset="0" stop-color="#e9ba80" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#e9ba80" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#moon)"/>
+  <!-- city skyline through window -->
+  <g fill="#0e0c16" stroke="#e9ba80" stroke-opacity="0.2">
+    <rect x="50" y="280" width="70" height="180"/>
+    <rect x="140" y="230" width="90" height="230"/>
+    <rect x="250" y="300" width="60" height="160"/>
+    <rect x="330" y="200" width="100" height="260"/>
+    <rect x="450" y="260" width="80" height="200"/>
+    <rect x="550" y="220" width="95" height="240"/>
+    <rect x="670" y="290" width="80" height="170"/>
+  </g>
+  <!-- window lights -->
+  <g fill="#e9ba80" opacity="0.7">
+    <rect x="60" y="300" width="8" height="8"/><rect x="80" y="320" width="8" height="8"/>
+    <rect x="155" y="250" width="8" height="8"/><rect x="185" y="270" width="8" height="8"/>
+    <rect x="210" y="290" width="8" height="8"/><rect x="350" y="220" width="8" height="8"/>
+    <rect x="390" y="250" width="8" height="8"/><rect x="410" y="300" width="8" height="8"/>
+    <rect x="470" y="280" width="8" height="8"/><rect x="570" y="240" width="8" height="8"/>
+    <rect x="610" y="280" width="8" height="8"/><rect x="690" y="310" width="8" height="8"/>
+  </g>
+  <!-- moon -->
+  <circle cx="620" cy="140" r="48" fill="#e9ba80" opacity="0.85"/>
+  <circle cx="640" cy="130" r="44" fill="#14101c"/>
+  <!-- stars -->
+  <g fill="#f5efe6">
+    <circle cx="120" cy="80" r="1.8" opacity="0.8"/><circle cx="220" cy="120" r="1.3" opacity="0.55"/>
+    <circle cx="340" cy="70" r="1.6" opacity="0.7"/><circle cx="480" cy="100" r="1.4" opacity="0.6"/>
+    <circle cx="720" cy="60" r="1.7" opacity="0.75"/><circle cx="80" cy="160" r="1.2" opacity="0.5"/>
+  </g>
+  <!-- foreground table with drinks -->
+  <ellipse cx="400" cy="530" rx="220" ry="50" fill="#16151f" stroke="#e9ba80" stroke-opacity="0.4"/>
+  <g fill="#2e2436" stroke="#e9ba80" stroke-opacity="0.5">
+    <rect x="320" y="470" width="36" height="55" rx="6"/>
+    <rect x="380" y="480" width="30" height="45" rx="6"/>
+    <circle cx="460" cy="500" r="22"/>
+    <rect x="500" y="475" width="34" height="50" rx="6"/>
+  </g>
+  <!-- neon sign -->
+  <rect x="250" y="40" width="300" height="60" rx="8" fill="none" stroke="#e9ba80" stroke-width="2" opacity="0.7"/>
+  <text x="400" y="82" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#e9ba80" opacity="0.95">MAHARANI NIGHT</text>
+  <rect y="540" width="800" height="60" fill="#0b0a10"/>
+  <text x="40" y="580" font-family="system-ui,sans-serif" font-size="14" fill="#f5efe6" opacity="0.55">Buka setiap malam · WIB</text>
+</svg>

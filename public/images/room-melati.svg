@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Room Melati">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a1f2e"/>
+      <stop offset="1" stop-color="#16121c"/>
+    </linearGradient>
+    <linearGradient id="floorM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1622"/>
+      <stop offset="1" stop-color="#0e0c14"/>
+    </linearGradient>
+    <radialGradient id="lampM" cx="0.5" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#e9ba80" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#e9ba80" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ledM" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e9ba80" stop-opacity="0.8"/>
+      <stop offset="1" stop-color="#e9ba80" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#wall)"/>
+  <rect width="800" height="600" fill="url(#lampM)"/>
+  <!-- acoustic panels -->
+  <g fill="#1e1726" stroke="#e9ba80" stroke-opacity="0.2">
+    <rect x="80" y="120" width="70" height="200" rx="4"/>
+    <rect x="170" y="120" width="70" height="200" rx="4"/>
+    <rect x="560" y="120" width="70" height="200" rx="4"/>
+    <rect x="650" y="120" width="70" height="200" rx="4"/>
+  </g>
+  <!-- LED strip -->
+  <rect x="60" y="90" width="680" height="6" rx="3" fill="#e9ba80" opacity="0.85"/>
+  <rect x="60" y="90" width="680" height="18" rx="9" fill="url(#ledM)" opacity="0.35"/>
+  <!-- screen -->
+  <rect x="280" y="150" width="240" height="140" rx="8" fill="#0b0a10" stroke="#e9ba80" stroke-opacity="0.5" stroke-width="2"/>
+  <rect x="292" y="162" width="216" height="116" rx="4" fill="#241c30"/>
+  <text x="400" y="230" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#e9ba80" opacity="0.9">KARAOKE</text>
+  <!-- couch -->
+  <g fill="#2e2436" stroke="#e9ba80" stroke-opacity="0.35" stroke-width="2">
+    <path d="M160 470 Q160 400 240 400 L560 400 Q640 400 640 470 L640 520 L160 520 Z"/>
+    <path d="M200 400 Q200 350 260 350 L540 350 Q600 350 600 400" fill="#3a2e44"/>
+  </g>
+  <!-- table -->
+  <ellipse cx="400" cy="530" rx="90" ry="18" fill="#1a1522" stroke="#e9ba80" stroke-opacity="0.4"/>
+  <line x1="400" y1="548" x2="400" y2="580" stroke="#e9ba80" stroke-opacity="0.4" stroke-width="3"/>
+  <!-- mic stand -->
+  <g transform="translate(680 340)" stroke="#e9ba80" stroke-opacity="0.7" fill="none" stroke-width="3">
+    <line x1="0" y1="0" x2="0" y2="140"/>
+    <line x1="-20" y1="140" x2="20" y2="140"/>
+    <rect x="-10" y="-40" width="20" height="36" rx="10" fill="#16151f"/>
+  </g>
+  <!-- floor -->
+  <rect y="520" width="800" height="80" fill="url(#floorM)"/>
+  <line x1="0" y1="520" x2="800" y2="520" stroke="#e9ba80" stroke-opacity="0.2"/>
+  <!-- label -->
+  <text x="40" y="570" font-family="Georgia, serif" font-size="22" fill="#e9ba80" opacity="0.9">MELATI</text>
+  <text x="40" y="592" font-family="system-ui,sans-serif" font-size="12" fill="#f5efe6" opacity="0.55">Warm · 4 pax</text>
+</svg>

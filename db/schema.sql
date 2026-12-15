@@ -48,3 +48,15 @@ ALTER TABLE admin_sessions ADD COLUMN IF NOT EXISTS username text;
 DELETE FROM admin_sessions WHERE username IS NULL;
 ALTER TABLE admin_sessions ALTER COLUMN username SET NOT NULL;
 CREATE INDEX IF NOT EXISTS admin_sessions_username ON admin_sessions(username);
+
+-- Generic sliding-window rate limits (public API, login by IP, admin mutations).
+CREATE TABLE IF NOT EXISTS rate_limits(key text PRIMARY KEY,attempts int NOT NULL,window_start timestamptz NOT NULL);
+CREATE INDEX IF NOT EXISTS rate_limits_window ON rate_limits(window_start);
+
+-- F&B line items track when they were sold for reporting.
+ALTER TABLE booking_items ADD COLUMN IF NOT EXISTS created timestamptz DEFAULT now();
+CREATE INDEX IF NOT EXISTS booking_items_created_idx ON booking_items(created);
+
+-- Report lookups by payment settlement time.
+CREATE INDEX IF NOT EXISTS payments_updated_idx ON payments(updated_at) WHERE status IN ('paid','refunded');
+CREATE INDEX IF NOT EXISTS bookings_starts_idx ON bookings(starts);

@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="Suasana lounge karaoke Maharani">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b0a10"/>
+      <stop offset="0.55" stop-color="#14101c"/>
+      <stop offset="1" stop-color="#1c1424"/>
+    </linearGradient>
+    <radialGradient id="glowGold" cx="0.72" cy="0.28" r="0.55">
+      <stop offset="0" stop-color="#e9ba80" stop-opacity="0.42"/>
+      <stop offset="0.45" stop-color="#c4784a" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#e9ba80" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowRose" cx="0.18" cy="0.75" r="0.5">
+      <stop offset="0" stop-color="#8b3a5e" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#8b3a5e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="spot" cx="0.5" cy="0" r="0.7">
+      <stop offset="0" stop-color="#f0d0a0" stop-opacity="0.5"/>
+      <stop offset="1" stop-color="#f0d0a0" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1522"/>
+      <stop offset="1" stop-color="#0b0a10"/>
+    </linearGradient>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.9 0 0 0 0 0.73 0 0 0 0 0.5 0 0 0 0.05 0"/>
+    </filter>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <rect width="1600" height="900" fill="url(#glowGold)"/>
+  <rect width="1600" height="900" fill="url(#glowRose)"/>
+  <!-- stage light cones -->
+  <g opacity="0.55" filter="url(#soft)">
+    <polygon points="980,-40 1180,900 780,900" fill="url(#spot)"/>
+    <polygon points="1280,-40 1480,900 1080,900" fill="url(#spot)" opacity="0.6"/>
+  </g>
+  <!-- art deco arch -->
+  <g fill="none" stroke="#e9ba80" stroke-opacity="0.35" stroke-width="2">
+    <path d="M420 900 V420 A380 380 0 0 1 1180 420 V900"/>
+    <path d="M470 900 V440 A330 330 0 0 1 1130 440 V900" stroke-opacity="0.18"/>
+    <path d="M520 900 V460 A280 280 0 0 1 1080 460 V900" stroke-opacity="0.1"/>
+  </g>
+  <!-- hanging lamps -->
+  <g stroke="#e9ba80" stroke-opacity="0.5" fill="#e9ba80">
+    <line x1="300" y1="0" x2="300" y2="160" stroke-width="2"/>
+    <circle cx="300" cy="175" r="16" fill-opacity="0.85"/>
+    <circle cx="300" cy="175" r="34" fill-opacity="0.15"/>
+    <line x1="520" y1="0" x2="520" y2="110" stroke-width="2"/>
+    <circle cx="520" cy="124" r="12" fill-opacity="0.75"/>
+    <circle cx="520" cy="124" r="26" fill-opacity="0.12"/>
+    <line x1="1320" y1="0" x2="1320" y2="140" stroke-width="2"/>
+    <circle cx="1320" cy="155" r="14" fill-opacity="0.8"/>
+    <circle cx="1320" cy="155" r="30" fill-opacity="0.14"/>
+  </g>
+  <!-- microphone silhouette -->
+  <g transform="translate(860 470)" fill="#0b0a10" stroke="#e9ba80" stroke-width="3">
+    <rect x="-28" y="-120" width="56" height="100" rx="28" fill="#16151f"/>
+    <line x1="0" y1="-20" x2="0" y2="90" stroke-width="5"/>
+    <path d="M-50 90 Q0 130 50 90" fill="none" stroke-width="5"/>
+    <line x1="-70" y1="90" x2="70" y2="90" stroke-width="5"/>
+    <!-- grille lines -->
+    <g stroke="#e9ba80" stroke-opacity="0.55" stroke-width="2">
+      <line x1="-16" y1="-95" x2="16" y2="-95"/>
+      <line x1="-18" y1="-75" x2="18" y2="-75"/>
+      <line x1="-18" y1="-55" x2="18" y2="-55"/>
+      <line x1="-16" y1="-38" x2="16" y2="-38"/>
+    </g>
+  </g>
+  <!-- floor -->
+  <rect y="720" width="1600" height="180" fill="url(#floor)"/>
+  <line x1="0" y1="720" x2="1600" y2="720" stroke="#e9ba80" stroke-opacity="0.25"/>
+  <!-- couch silhouettes -->
+  <g fill="#16151f" stroke="#e9ba80" stroke-opacity="0.3" stroke-width="2">
+    <path d="M140 780 Q140 720 220 720 L420 720 Q500 720 500 780 L500 840 L140 840 Z"/>
+    <path d="M1100 790 Q1100 740 1170 740 L1360 740 Q1430 740 1430 790 L1430 845 L1100 845 Z"/>
+  </g>
+  <!-- vinyl / notes accents -->
+  <g fill="none" stroke="#e9ba80" stroke-opacity="0.4" stroke-width="2">
+    <circle cx="240" cy="340" r="46"/>
+    <circle cx="240" cy="340" r="14"/>
+    <path d="M1400 320 v-60 q40-10 60 10 v70" />
+    <circle cx="1400" cy="340" r="14"/>
+    <circle cx="1460" cy="340" r="14"/>
+  </g>
+  <!-- floating particles -->
+  <g fill="#e9ba80">
+    <circle cx="640" cy="200" r="2.5" opacity="0.7"/>
+    <circle cx="720" cy="260" r="1.8" opacity="0.5"/>
+    <circle cx="980" cy="180" r="2.2" opacity="0.6"/>
+    <circle cx="1100" cy="300" r="1.6" opacity="0.45"/>
+    <circle cx="480" cy="300" r="2" opacity="0.55"/>
+    <circle cx="1260" cy="220" r="2.4" opacity="0.5"/>
+    <circle cx="360" cy="480" r="1.7" opacity="0.4"/>
+    <circle cx="1500" cy="480" r="2" opacity="0.45"/>
+  </g>
+  <!-- grain -->
+  <rect width="1600" height="900" filter="url(#grain)" opacity="0.55" style="mix-blend-mode:overlay"/>
+  <!-- vignette -->
+  <rect width="1600" height="900" fill="none"/>
+  <rect width="1600" height="900" fill="url(#bg)" opacity="0" />
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Sesi karaoke bersama teman">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1c1424"/>
+      <stop offset="1" stop-color="#0b0a10"/>
+    </linearGradient>
+    <radialGradient id="g" cx="0.4" cy="0.35" r="0.65">
+      <stop offset="0" stop-color="#e9ba80" stop-opacity="0.4"/>
+      <stop offset="1" stop-color="#e9ba80" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#g)"/>
+  <!-- friends silhouette group singing -->
+  <g fill="#16151f" stroke="#e9ba80" stroke-opacity="0.5" stroke-width="2.5">
+    <circle cx="280" cy="300" r="36"/>
+    <path d="M220 480 Q220 370 280 365 Q340 370 340 480"/>
+    <circle cx="420" cy="280" r="40"/>
+    <path d="M350 480 Q350 355 420 350 Q490 355 490 480"/>
+    <circle cx="560" cy="310" r="34"/>
+    <path d="M505 480 Q505 385 560 380 Q615 385 615 480"/>
+  </g>
+  <!-- mic raised -->
+  <g transform="translate(420 200)" stroke="#e9ba80" stroke-width="3" fill="#0b0a10">
+    <rect x="-12" y="-50" width="24" height="42" rx="12"/>
+    <line x1="0" y1="-8" x2="0" y2="40"/>
+  </g>
+  <!-- screen glow -->
+  <rect x="150" y="80" width="500" height="120" rx="8" fill="#0b0a10" stroke="#e9ba80" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="162" y="92" width="476" height="96" rx="4" fill="#241c30"/>
+  <text x="400" y="150" text-anchor="middle" font-family="Georgia, serif" font-size="32" fill="#e9ba80" opacity="0.9">♪ NYANYIKAN ♪</text>
+  <!-- floor -->
+  <rect y="480" width="800" height="120" fill="#0b0a10"/>
+  <line x1="0" y1="480" x2="800" y2="480" stroke="#e9ba80" stroke-opacity="0.25"/>
+  <!-- confetti -->
+  <g fill="#e9ba80">
+    <rect x="180" y="250" width="8" height="4" rx="1" transform="rotate(25 180 250)" opacity="0.7"/>
+    <rect x="620" y="270" width="8" height="4" rx="1" transform="rotate(-20 620 270)" opacity="0.6"/>
+    <rect x="300" y="180" width="6" height="3" rx="1" transform="rotate(40 300 180)" opacity="0.5"/>
+    <rect x="540" y="200" width="6" height="3" rx="1" transform="rotate(-35 540 200)" opacity="0.55"/>
+  </g>
+  <text x="40" y="560" font-family="Georgia, serif" font-size="22" fill="#e9ba80" opacity="0.9">Momen Anda</text>
+  <text x="40" y="585" font-family="system-ui,sans-serif" font-size="13" fill="#f5efe6" opacity="0.55">Ajak teman, isi lagu, nikmati malamnya</text>
+</svg>

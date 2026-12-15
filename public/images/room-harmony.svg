@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Room Harmony">
+  <defs>
+    <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2c1a24"/>
+      <stop offset="1" stop-color="#160f16"/>
+    </linearGradient>
+    <linearGradient id="floorH" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c1218"/>
+      <stop offset="1" stop-color="#0e0a10"/>
+    </linearGradient>
+    <radialGradient id="lampH" cx="0.5" cy="0.18" r="0.6">
+      <stop offset="0" stop-color="#e07a8a" stop-opacity="0.42"/>
+      <stop offset="1" stop-color="#e07a8a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ledH" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#e07a8a" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#e07a8a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#wall)"/>
+  <rect width="800" height="600" fill="url(#lampH)"/>
+  <g fill="#24141c" stroke="#e07a8a" stroke-opacity="0.22">
+    <rect x="75" y="125" width="72" height="195" rx="4"/>
+    <rect x="167" y="125" width="72" height="195" rx="4"/>
+    <rect x="561" y="125" width="72" height="195" rx="4"/>
+    <rect x="653" y="125" width="72" height="195" rx="4"/>
+  </g>
+  <rect x="60" y="92" width="680" height="6" rx="3" fill="#e07a8a" opacity="0.85"/>
+  <rect x="60" y="92" width="680" height="18" rx="9" fill="url(#ledH)" opacity="0.35"/>
+  <rect x="275" y="152" width="250" height="145" rx="8" fill="#0e0a10" stroke="#e07a8a" stroke-opacity="0.5" stroke-width="2"/>
+  <rect x="287" y="164" width="226" height="121" rx="4" fill="#2c1a24"/>
+  <text x="400" y="235" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#e07a8a" opacity="0.9">KARAOKE</text>
+  <!-- round table lounge -->
+  <g fill="#2e1c26" stroke="#e07a8a" stroke-opacity="0.35" stroke-width="2">
+    <ellipse cx="400" cy="470" rx="150" ry="55"/>
+    <path d="M250 470 Q250 400 330 395 L470 395 Q550 400 550 470" fill="#3a2430"/>
+  </g>
+  <ellipse cx="400" cy="530" rx="100" ry="20" fill="#160f16" stroke="#e07a8a" stroke-opacity="0.4"/>
+  <line x1="400" y1="550" x2="400" y2="582" stroke="#e07a8a" stroke-opacity="0.4" stroke-width="3"/>
+  <!-- disco ball -->
+  <g transform="translate(400 70)">
+    <line x1="0" y1="-70" x2="0" y2="0" stroke="#e07a8a" stroke-opacity="0.5" stroke-width="2"/>
+    <circle cx="0" cy="14" r="22" fill="#3a2430" stroke="#e07a8a" stroke-opacity="0.7" stroke-width="2"/>
+    <g fill="#e07a8a" opacity="0.7">
+      <circle cx="-6" cy="8" r="2"/><circle cx="4" cy="12" r="2"/><circle cx="-2" cy="20" r="2"/><circle cx="8" cy="18" r="2"/>
+    </g>
+  </g>
+  <rect y="525" width="800" height="75" fill="url(#floorH)"/>
+  <line x1="0" y1="525" x2="800" y2="525" stroke="#e07a8a" stroke-opacity="0.2"/>
+  <text x="40" y="572" font-family="Georgia, serif" font-size="22" fill="#e07a8a" opacity="0.95">HARMONY</text>
+  <text x="40" y="594" font-family="system-ui,sans-serif" font-size="12" fill="#f5efe6" opacity="0.55">Rosé · 8 pax</text>
+</svg>

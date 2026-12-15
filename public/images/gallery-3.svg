@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Panggung karaoke">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1220"/>
+      <stop offset="1" stop-color="#0b0a10"/>
+    </linearGradient>
+    <radialGradient id="stage" cx="0.5" cy="0.4" r="0.55">
+      <stop offset="0" stop-color="#e9ba80" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#e9ba80" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f0d0a0" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#f0d0a0" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <rect width="800" height="600" fill="url(#stage)"/>
+  <!-- light beams -->
+  <g filter="none" opacity="0.6">
+    <polygon points="300,0 360,0 480,480 200,480" fill="url(#beam)"/>
+    <polygon points="480,0 520,0 620,480 380,480" fill="url(#beam)" opacity="0.5"/>
+  </g>
+  <!-- stage platform -->
+  <ellipse cx="400" cy="480" rx="280" ry="60" fill="#16151f" stroke="#e9ba80" stroke-opacity="0.4" stroke-width="2"/>
+  <ellipse cx="400" cy="475" rx="240" ry="45" fill="#1e1a2a"/>
+  <!-- performer silhouette -->
+  <g fill="#0b0a10" stroke="#e9ba80" stroke-opacity="0.65" stroke-width="2.5">
+    <circle cx="400" cy="300" r="34"/>
+    <path d="M350 460 Q350 360 400 355 Q450 360 450 460"/>
+    <line x1="430" y1="380" x2="500" y2="330"/>
+  </g>
+  <!-- handheld mic -->
+  <g transform="translate(510 320)" stroke="#e9ba80" stroke-width="3" fill="#0b0a10">
+    <rect x="-10" y="-30" width="20" height="30" rx="10"/>
+    <line x1="0" y1="0" x2="0" y2="30"/>
+  </g>
+  <!-- speakers -->
+  <g fill="#16151f" stroke="#e9ba80" stroke-opacity="0.35" stroke-width="2">
+    <rect x="80" y="340" width="90" height="140" rx="6"/>
+    <circle cx="125" cy="390" r="22"/><circle cx="125" cy="450" r="16"/>
+    <rect x="630" y="340" width="90" height="140" rx="6"/>
+    <circle cx="675" cy="390" r="22"/><circle cx="675" cy="450" r="16"/>
+  </g>
+  <!-- note marks -->
+  <g fill="#e9ba80" opacity="0.75" font-family="Georgia, serif">
+    <text x="220" y="220" font-size="42">♪</text>
+    <text x="560" y="200" font-size="36">♫</text>
+    <text x="500" y="260" font-size="28">♪</text>
+  </g>
+  <rect y="540" width="800" height="60" fill="#0b0a10"/>
+  <text x="40" y="580" font-family="Georgia, serif" font-size="22" fill="#e9ba80" opacity="0.9">Panggung Anda</text>
+</svg>
